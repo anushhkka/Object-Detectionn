@@ -1,0 +1,16 @@
+{
+  "name": "mobilenet-ssd",
+  "version": "1.0.0",
+  "description": "A caffe implementation of MobileNet-SSD detection network, with pretrained weights on VOC0712 and mAP=0.727.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.21.0",
+    "@tensorflow/tfjs-node": "^4.21.0"
+  }
+}
